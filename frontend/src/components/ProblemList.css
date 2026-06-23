@@ -1,0 +1,26 @@
+.problem-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .problem-list {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .problem-list {
+        padding: 10px;
+        gap: 15px;
+    }
+}
+

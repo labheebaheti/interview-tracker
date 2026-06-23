@@ -1,0 +1,112 @@
+.problem-card {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.problem-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.problem-title {
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    color: #f8fafc;
+}
+
+.problem-difficulty {
+    display: inline-block;
+    background-color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.problem-status {
+    display: inline-block;
+    background-color: #16a34a;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.problem-topic {
+    margin-top: 12px;
+    color: #cbd5e1;
+    font-weight: 500;
+}
+
+.problem-card button {
+    margin-top: 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.problem-card button:first-of-type {
+    background-color: #dc2626;
+    color: white;
+}
+
+.problem-card button:first-of-type:hover {
+    background-color: #b91c1c;
+}
+
+.problem-card button:last-of-type {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.problem-card button:last-of-type:hover {
+    background-color: #d97706;
+}
+
+@media (max-width: 768px) {
+    .problem-card {
+        padding: 16px;
+    }
+
+    .problem-card button {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    color: white;
+    margin: 8px 0;
+    font-size: 0.9rem;
+}
+
+/* Easy */
+
+.Easy {
+    background-color: #22c55e;
+}
+
+/* Medium */
+
+.Medium {
+    background-color: #f59e0b;
+}
+
+/* Hard */
+
+.Hard {
+    background-color: #ef4444;
+}

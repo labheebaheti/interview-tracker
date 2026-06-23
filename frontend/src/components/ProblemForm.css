@@ -1,0 +1,66 @@
+.problem-form {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    padding: 25px;
+    border-radius: 18px;
+    margin: 25px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.problem-form h2 {
+    width: 100%;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.problem-form input,
+.problem-form select {
+    flex: 1;
+    min-width: 220px;
+
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.problem-form input:focus,
+.problem-form select:focus {
+    border-color: #3b82f6;
+}
+
+.problem-form button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.problem-form button:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .problem-form {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 15px;
+    }
+
+    .problem-form input,
+    .problem-form select,
+    .problem-form button {
+        width: 100%;
+        min-width: unset;
+    }
+}
